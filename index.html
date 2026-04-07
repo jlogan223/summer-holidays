@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>UK Summer Holiday Escapes — Pinterest Holiday Inspiration</title>
+<meta name="description" content="UK Summer Holiday Escapes curates the best package holidays, beach resorts and sun destinations on Pinterest — Turkey, Spain, Greece, Portugal and beyond."/>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --sea:#0077b6;--sky:#00b4d8;--sand:#f4a261;--white:#fffffe;
+  --deep:#03045e;--light-sea:#caf0f8;--text:#023047;--mid:#457b9d;
+}
+body{background:var(--white);color:var(--text);font-family:'Nunito',sans-serif;font-size:16px;line-height:1.6}
+
+/* TOPBAR */
+.topbar{background:var(--deep);padding:14px 56px;text-align:center;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.5);font-weight:500}
+.topbar span{color:var(--sky)}
+
+/* NAV */
+nav{background:var(--white);border-bottom:1px solid rgba(0,119,182,0.1);padding:18px 56px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+.nav-logo{font-family:'Abril Fatface',cursive;font-size:20px;color:var(--deep);letter-spacing:-0.5px}
+.nav-logo span{color:var(--sea)}
+.nav-right{display:flex;align-items:center;gap:24px}
+.nav-right a{font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--mid);text-decoration:none}
+.nav-right a:hover{color:var(--sea)}
+.nav-pill{background:var(--sea);color:#fff;padding:7px 18px;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+
+/* HERO */
+.hero{
+  background:linear-gradient(160deg,var(--deep) 0%,#014f86 50%,#0077b6 100%);
+  padding:80px 56px;min-height:80vh;
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+}
+/* sun effect */
+.hero-sun{
+  position:absolute;right:-60px;top:-60px;
+  width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(244,162,97,0.25) 0%,rgba(244,162,97,0.08) 40%,transparent 70%);
+}
+/* wave */
+.hero-wave{
+  position:absolute;bottom:-2px;left:0;right:0;height:80px;
+  background:var(--white);
+  clip-path:ellipse(55% 100% at 50% 100%);
+}
+.hero-inner{max-width:1040px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.2fr 0.8fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(0,180,216,0.2);border:1px solid rgba(0,180,216,0.35);color:var(--sky);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;padding:6px 14px;margin-bottom:22px}
+.hero-h1{font-family:'Abril Fatface',cursive;font-size:clamp(44px,6vw,76px);line-height:1.0;color:#fff;margin-bottom:20px;letter-spacing:-1px}
+.hero-h1 span{color:var(--sand)}
+.hero-p{font-size:17px;color:rgba(255,255,255,0.6);line-height:1.75;font-weight:300;margin-bottom:36px}
+.hero-stat-row{display:flex;gap:0}
+.hs{padding-right:28px;border-right:1px solid rgba(255,255,255,0.12);margin-right:28px}
+.hs:last-child{border-right:none}
+.hs-val{font-family:'Abril Fatface',cursive;font-size:28px;color:var(--sand);line-height:1}
+.hs-lbl{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-top:4px}
+/* destination cards */
+.dest-cards{display:flex;flex-direction:column;gap:8px}
+.dc{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);padding:14px 18px;display:flex;align-items:center;gap:14px}
+.dc-flag{font-size:20px;flex-shrink:0}
+.dc-country{font-size:14px;font-weight:600;color:#fff}
+.dc-desc{font-size:12px;color:rgba(255,255,255,0.45);font-weight:300}
+.dc-tag{margin-left:auto;font-size:10px;letter-spacing:1px;text-transform:uppercase;background:rgba(0,180,216,0.2);color:var(--sky);padding:3px 8px;flex-shrink:0}
+
+/* DESTINATIONS */
+.dests{padding:72px 56px;background:var(--white)}
+.dests-inner{max-width:1040px;margin:0 auto}
+.d-tag{display:inline-block;background:var(--light-sea);color:var(--sea);font-size:10px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700;padding:5px 12px;margin-bottom:14px}
+.d-h2{font-family:'Abril Fatface',cursive;font-size:clamp(32px,4vw,52px);color:var(--deep);margin-bottom:12px;line-height:1.1}
+.d-p{font-size:15px;color:var(--mid);line-height:1.8;font-weight:300;max-width:560px;margin-bottom:44px}
+.dest-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;background:rgba(0,119,182,0.08)}
+.dest-tile{background:var(--white);padding:28px 22px;border-top:3px solid transparent;transition:border-color 0.2s}
+.dest-tile:hover{border-top-color:var(--sea)}
+.dt-flag{font-size:28px;margin-bottom:10px}
+.dt-name{font-family:'Abril Fatface',cursive;font-size:19px;color:var(--deep);margin-bottom:4px}
+.dt-desc{font-size:13px;color:var(--mid);line-height:1.6;font-weight:300}
+
+/* ABOUT */
+.about{padding:72px 56px;background:var(--light-sea)}
+.about-inner{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.ab-h2{font-family:'Abril Fatface',cursive;font-size:36px;color:var(--deep);margin-bottom:16px;line-height:1.1}
+.ab-p{font-size:15px;color:var(--mid);line-height:1.8;font-weight:300;margin-bottom:14px}
+.ab-panel{background:var(--white);border-top:3px solid var(--sea);padding:32px}
+.abp-head{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700;color:var(--sea);margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid rgba(0,119,182,0.1)}
+.abp-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(0,119,182,0.07);font-size:13px;gap:12px}
+.abp-row:last-child{border-bottom:none}
+.abp-k{color:var(--mid);font-weight:300}
+.abp-v{color:var(--text);font-weight:700;text-align:right}
+
+/* DISCLOSURE */
+.disclosure{background:rgba(0,119,182,0.05);padding:40px 56px;border-top:1px solid rgba(0,119,182,0.1)}
+.disclosure-inner{max-width:1040px;margin:0 auto}
+.disclosure h3{font-size:15px;font-weight:700;color:var(--deep);margin-bottom:8px}
+.disclosure p{font-size:13px;color:var(--mid);line-height:1.7;font-weight:300;max-width:720px}
+
+/* FOOTER */
+footer{background:var(--deep);padding:24px 56px}
+.footer-inner{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer p{font-size:12px;color:rgba(255,255,255,0.25)}
+footer a{color:rgba(255,255,255,0.25);text-decoration:none}
+
+@media(max-width:740px){
+  .topbar,nav,.hero,.dests,.about,.disclosure,footer{padding-left:24px;padding-right:24px}
+  .hero-inner,.about-inner{grid-template-columns:1fr;gap:36px}
+  .footer-inner{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">Pinterest publisher · <span>Summer 2026</span> · Package holidays from the UK</div>
+
+<nav>
+  <div class="nav-logo">Summer Holiday <span>Escapes</span></div>
+  <div class="nav-right">
+    <a href="#destinations">Destinations</a>
+    <a href="#about">About</a>
+    <span class="nav-pill">Pinterest Publisher</span>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-sun"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">Pinterest Content Publisher</div>
+      <h1 class="hero-h1">Your next summer holiday<br><span>starts here</span></h1>
+      <p class="hero-p">UK Summer Holiday Escapes is a Pinterest channel dedicated to package holiday inspiration for UK families and couples. Spain, Turkey, Greece, Portugal, Croatia — the destinations people are actually booking, pinned daily with direct links to the best deals.</p>
+      <div class="hero-stat-row">
+        <div class="hs"><div class="hs-val">8</div><div class="hs-lbl">Pins / day</div></div>
+        <div class="hs"><div class="hs-val">UK</div><div class="hs-lbl">Audience</div></div>
+        <div class="hs"><div class="hs-val">AWIN</div><div class="hs-lbl">Network</div></div>
+      </div>
+    </div>
+    <div class="dest-cards">
+      <div class="dc"><span class="dc-flag">🇹🇷</span><div><div class="dc-country">Turkey</div><div class="dc-desc">Antalya, Bodrum, Marmaris</div></div><span class="dc-tag">Trending</span></div>
+      <div class="dc"><span class="dc-flag">🇪🇸</span><div><div class="dc-country">Spain</div><div class="dc-desc">Costa del Sol, Majorca, Tenerife</div></div><span class="dc-tag">Popular</span></div>
+      <div class="dc"><span class="dc-flag">🇬🇷</span><div><div class="dc-country">Greece</div><div class="dc-desc">Crete, Rhodes, Santorini, Corfu</div></div><span class="dc-tag">Family</span></div>
+      <div class="dc"><span class="dc-flag">🇵🇹</span><div><div class="dc-country">Portugal</div><div class="dc-desc">Algarve, Madeira, Lisbon</div></div><span class="dc-tag">Growing</span></div>
+      <div class="dc"><span class="dc-flag">🇭🇷</span><div><div class="dc-country">Croatia</div><div class="dc-desc">Dubrovnik, Split, Hvar</div></div><span class="dc-tag">Popular</span></div>
+    </div>
+  </div>
+  <div class="hero-wave"></div>
+</div>
+
+<div class="dests" id="destinations">
+  <div class="dests-inner">
+    <div class="d-tag">Pinterest Boards</div>
+    <h2 class="d-h2">Six boards for six ways to holiday</h2>
+    <p class="d-p">Every pin features a real holiday from an approved AWIN travel partner, links directly to a booking page, and carries full #ad disclosure. Content is curated around real destinations UK holidaymakers are actually searching for this summer.</p>
+    <div class="dest-grid">
+      <div class="dest-tile"><div class="dt-flag">🌊</div><div class="dt-name">All-Inclusive Holidays</div><div class="dt-desc">Turkey, Spain and Greece all-inclusive resorts — food, drinks and entertainment included.</div></div>
+      <div class="dest-tile"><div class="dt-flag">👨‍👩‍👧‍👦</div><div class="dt-name">Family Holiday Ideas</div><div class="dt-desc">Kid-friendly resorts, waterparks and the destinations that keep everyone happy.</div></div>
+      <div class="dest-tile"><div class="dt-flag">🏖</div><div class="dt-name">Beach Holidays</div><div class="dt-desc">The best beaches in the Med — from the Costa del Sol to the Croatian coastline.</div></div>
+      <div class="dest-tile"><div class="dt-flag">🏛</div><div class="dt-name">City Breaks Abroad</div><div class="dt-desc">Barcelona, Rome, Lisbon, Athens — city breaks with flights from the UK.</div></div>
+      <div class="dest-tile"><div class="dt-flag">✈️</div><div class="dt-name">Package Holiday Deals</div><div class="dt-desc">The best ATOL-protected package deals with flights, hotel and transfers included.</div></div>
+      <div class="dest-tile"><div class="dt-flag">💑</div><div class="dt-name">Couples Getaways</div><div class="dt-desc">Romantic escapes for two — boutique hotels, vineyard stays and coastal hideaways.</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="about" id="about">
+  <div class="about-inner">
+    <div>
+      <h2 class="ab-h2">About this channel</h2>
+      <p class="ab-p">UK Summer Holiday Escapes is a Pinterest Business account publishing daily package holiday and travel inspiration to a UK audience actively planning their summer break. The channel focuses on the destinations UK families and couples are actually booking — Turkey, Spain, Greece, Portugal, Croatia and the Canary Islands.</p>
+      <p class="ab-p">Pinterest is where UK holiday planning begins. People save destinations to boards, share ideas with partners and return to links when ready to book. Our content reaches that audience at the inspiration stage, driving traffic directly to AWIN-partnered tour operators and holiday booking sites.</p>
+      <p class="ab-p">All pins link directly to bookable packages through approved AWIN travel merchant programmes. Every post carries full #ad disclosure in compliance with ASA guidelines. Operated by a UK Ltd company.</p>
+    </div>
+    <div class="ab-panel">
+      <div class="abp-head">Publisher Details</div>
+      <div class="abp-row"><span class="abp-k">Channel</span><span class="abp-v">UK Summer Holiday Escapes</span></div>
+      <div class="abp-row"><span class="abp-k">Platform</span><span class="abp-v">Pinterest Business</span></div>
+      <div class="abp-row"><span class="abp-k">Affiliate network</span><span class="abp-v">AWIN</span></div>
+      <div class="abp-row"><span class="abp-k">Daily output</span><span class="abp-v">8 product pins</span></div>
+      <div class="abp-row"><span class="abp-k">Audience</span><span class="abp-v">UK adults planning summer holidays</span></div>
+      <div class="abp-row"><span class="abp-k">Destinations</span><span class="abp-v">Turkey, Spain, Greece, Portugal, Croatia</span></div>
+      <div class="abp-row"><span class="abp-k">Content type</span><span class="abp-v">Package holidays, resorts, city breaks</span></div>
+      <div class="abp-row"><span class="abp-k">Disclosure</span><span class="abp-v">#ad on all posts, ASA compliant</span></div>
+      <div class="abp-row"><span class="abp-k">Operated by</span><span class="abp-v">UK Ltd Company</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="disclosure">
+  <div class="disclosure-inner">
+    <h3>Affiliate Disclosure</h3>
+    <p>UK Summer Holiday Escapes participates in affiliate marketing programmes through the AWIN affiliate network. We earn a small commission when readers make bookings through links featured in our Pinterest content, at no additional cost to them. All posts are clearly marked with #ad and #affiliate. We only feature holidays from approved AWIN travel merchant partners.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 UK Summer Holiday Escapes — UK Ltd Company · AWIN Affiliate Publisher</p>
+    <p><a href="https://jlogan223.github.io/affiliatestudio-app/privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
